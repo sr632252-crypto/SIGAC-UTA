@@ -160,6 +160,6 @@ n = estudiantes, h = altura del ABB, V = equipos, E = conexiones, U = usuarios, 
 
 Las dos clases imprimen `[OK]` o `[FALLA]` por cada verificación y un resumen al final. La lista completa está en `docs/matriz-pruebas.md`.
 
-## Integrantes
+## Autor
 
-Ver `docs/contribuciones.md`.
+Jonathan Tenorio (sr632252-crypto). Detalle en `docs/contribuciones.md`.

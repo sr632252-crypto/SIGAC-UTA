@@ -113,10 +113,12 @@ Resultado de la última ejecución: **CasoIntegrador 27/27** y **PruebasSIGAC 59
 | M5 > 6 con Zoe | Error "No existe el usuario: Zoe" |
 | Opción 9 en el menú principal | "Opcion no valida." |
 
-## 6. Capturas
+## 6. Evidencia de ejecución
 
-Guardar en `docs/capturas/` las capturas de la ejecución en su computadora:
+En `docs/capturas/` están las salidas reales de la consola:
 
-1. `caso-integrador.png`: salida de la opción 6 con el resumen 27 aprobadas.
-2. `pruebas.png`: salida de la opción 7 con el resumen 59 aprobadas.
-3. `menu-m1.png` a `menu-m5.png`: una operación de cada módulo.
+- `salida-caso-integrador.txt`: opción 6 del menú, 27 aprobadas.
+- `salida-pruebas.txt`: opción 7 del menú, 59 aprobadas.
+- `salida-menu.txt`: recorrido por los menús M1 a M5 (listar, comparar búsquedas, jerarquía, recorridos, BFS, eliminar arista, recomendaciones, solicitudes FIFO).
+
+Las capturas de pantalla (`.png`) de la ejecución en la computadora de cada integrante se agregan en la misma carpeta.

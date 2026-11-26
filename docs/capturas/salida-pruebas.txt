@@ -1,0 +1,67 @@
+
+=== PRUEBAS NORMALES ===
+[OK]    N01 Vector agrega y elimina en posicion -> [a, c]
+[OK]    N02 Lista enlazada inserta al inicio/final y elimina -> [1, 2, 4]
+[OK]    N03 Pila LIFO -> 3,2,1
+[OK]    N04 Cola FIFO -> 1,2,3
+[OK]    N05 Registrar y buscar por matricula (ABB, vector y lista dan el mismo objeto)
+[OK]    N06 Actualizar carrera mueve al estudiante en el arbol general -> UTA > FISEI > TI > 55
+[OK]    N07a Preorden -> 50, 30, 20, 40, 70, 60, 80
+[OK]    N07b Inorden -> 20, 30, 40, 50, 60, 70, 80
+[OK]    N07c Posorden -> 20, 40, 30, 60, 80, 70, 50
+[OK]    N08 Eliminar hoja (20) -> 30, 40, 50, 60, 70, 80
+[OK]    N09 Eliminar nodo con un hijo (30, queda 40) -> 50, 40, 70, 60, 80
+[OK]    N10 Eliminar raiz con dos hijos (50, sucesor 60) -> 60
+[OK]    N10b El ABB sigue siendo valido
+[OK]    N11 Jerarquia Universidad > Facultad > Carrera > Estudiante -> UTA > FISEI > Software > 50
+[OK]    N11b Altura del arbol general (4 niveles) -> 4
+[OK]    N12a BFS desde PC1 -> PC1, SW1, PC3, SRV1, PC2
+[OK]    N12b DFS desde PC1 -> PC1, SW1, SRV1, PC2, PC3
+[OK]    N12c Seis equipos en la red -> 6
+[OK]    N13 Eliminar equipo borra sus aristas entrantes y salientes
+[OK]    N14 Orden de recomendaciones para Ana -> Diego,Elena
+[OK]    N15 Deshacer eliminacion restaura en ABB, vector, lista y arbol general
+[OK]    N16 Buscar 80: el ABB hace menos comparaciones (2) que la secuencial (6)
+
+=== PRUEBAS EXTREMAS ===
+[OK]    E01 Vector crece de 1 a 10000 elementos
+[OK]    E02 ABB degenerado con 1000 matriculas ascendentes (altura 1000, 1000 comparaciones)
+[OK]    E03 ABB con un solo nodo queda vacio al eliminarlo
+[OK]    E04 Cola con 1000 solicitudes mantiene el orden FIFO
+[OK]    E05 BFS desde el equipo aislado PC4 -> PC4
+[OK]    E05b Desde PC4 no se alcanza a 5 equipos -> 5
+[OK]    E06 Usuario sin amigos no recibe recomendaciones
+[OK]    E07 Triangulo: todos son amigos directos, no hay recomendaciones
+[OK]    E08 Eliminar todos los estudiantes deja vacias todas las estructuras
+[OK]    E09 Deshacer 7 veces restaura todo y vacia el historial
+
+=== PRUEBAS ERRONEAS ===
+[OK]    R01 Matricula duplicada -> La matricula 50 ya esta registrada
+[OK]    R01b El duplicado no altera las estructuras
+[OK]    R02 Estudiante nulo -> El estudiante no puede ser nulo
+[OK]    R03 Matricula negativa -> La matricula debe ser un numero positivo
+[OK]    R04 Nombre vacio -> El nombre no puede estar vacio
+[OK]    R05 Carrera inexistente -> No existe la carrera: Medicina
+[OK]    R06 Buscar matricula inexistente devuelve null
+[OK]    R07 Eliminar matricula inexistente -> No existe un estudiante con matricula 999
+[OK]    R08 Desapilar pila vacia -> La pila esta vacia
+[OK]    R09 Procesar sin solicitudes pendientes -> No hay solicitudes pendientes
+[OK]    R10 Deshacer sin operaciones -> No hay operaciones para deshacer
+[OK]    R11 Conectar a equipo inexistente -> No existe el equipo: PC9
+[OK]    R12 Conexion duplicada -> La conexion PC1 -> SW1 ya existe
+[OK]    R13 Peso no positivo -> El peso debe ser mayor a 0
+[OK]    R14 Conectar un equipo consigo mismo -> Un equipo no se puede conectar consigo mismo
+[OK]    R15 Eliminar conexion inexistente -> No existe la conexion PC4 -> PC1
+[OK]    R16 BFS desde equipo inexistente -> No existe el equipo: PC99
+[OK]    R17a Amistad consigo mismo -> Un usuario no puede ser amigo de si mismo
+[OK]    R17b Amistad duplicada -> Beto y Ana ya son amigos
+[OK]    R17c Recomendar a usuario inexistente -> No existe el usuario: Zoe
+[OK]    R18a Solicitud con estudiante inexistente -> No existe un estudiante con matricula 999
+[OK]    R18b Solicitud con equipo inexistente -> No existe el equipo: PC9
+[OK]    R19 Equipo duplicado -> El equipo PC1 ya existe
+[OK]    R20 Eliminar en ABB vacio -> El ABB esta vacio
+[OK]    R21 Indice fuera de rango en el vector -> Indice fuera de rango: 0 (tamanio 0)
+[OK]    R22 Cargar el caso integrador dos veces -> Los datos del caso integrador solo se cargan en un sistema vacio
+[OK]    R23 Solicitud de estudiante eliminado se descarta
+
+Resultado: 59 aprobadas, 0 fallidas, 59 en total

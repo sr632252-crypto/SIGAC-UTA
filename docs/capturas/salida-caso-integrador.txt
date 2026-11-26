@@ -1,0 +1,68 @@
+CASO INTEGRADOR SIGAC-UTA
+Matriculas insertadas en orden: 50, 30, 70, 20, 40, 60, 80
+
+=== 1. Recorrido inorden del ABB ===
+[OK]    Inorden -> 20, 30, 40, 50, 60, 70, 80
+Preorden:  50, 30, 20, 40, 70, 60, 80
+Posorden:  20, 40, 30, 60, 80, 70, 50
+
+=== 2. Eliminar matricula 30 (politica: sucesor inorden) ===
+[OK]    Inorden despues de eliminar 30 -> 20, 40, 50, 60, 70, 80
+[OK]    Preorden despues de eliminar 30 -> 50, 40, 20, 70, 60, 80
+[OK]    El ABB conserva su propiedad
+[OK]    La matricula 30 ya no se encuentra
+[OK]    La 30 tambien salio del vector y de la lista
+
+=== 3. Procesar tres solicitudes FIFO ===
+Turno 1: #1 | matricula 50 | equipo PC1 | Practica de Java
+Turno 2: #2 | matricula 40 | equipo PC2 | Proyecto de grafos
+Turno 3: #3 | matricula 70 | equipo PC3 | Consulta de base de datos
+Atendida solicitud #1: Carlos Mena (50) usa PC1 - Practica de Java
+Atendida solicitud #2: Andres Chicaiza (40) usa PC2 - Proyecto de grafos
+Atendida solicitud #3: Mateo Villacis (70) usa PC3 - Consulta de base de datos
+[OK]    Primera atendida es la #1
+[OK]    Segunda atendida es la #2
+[OK]    Tercera atendida es la #3
+[OK]    Cola vacia al final -> 0
+
+=== 4. Recuperar dos operaciones LIFO ===
+Ultimas dos operaciones (la cima primero):
+1. Actualizacion de 40 - Andres Chicaiza (Software) -> 40 - Andres Chicaiza Ruiz (Software)
+2. Registro de 90 - Paula Rivera (TI)
+Se deshizo: Actualizacion de 40 - Andres Chicaiza (Software) -> 40 - Andres Chicaiza Ruiz (Software)
+Se deshizo: Registro de 90 - Paula Rivera (TI)
+[OK]    Primero se deshace la actualizacion (ultima en entrar)
+[OK]    Despues se deshace el registro de 90
+[OK]    Nombre de 40 restaurado -> Andres Chicaiza
+[OK]    La matricula 90 ya no existe
+[OK]    En la pila queda solo la eliminacion de 30 -> 1
+
+=== 5. BFS desde PC1 y equipos no alcanzables ===
+PC1 [PC] -> [SW1(1), PC3(4)]
+SW1 [Switch] -> [SRV1(2)]
+SRV1 [Servidor] -> [PC2(3)]
+PC2 [PC] -> (sin conexiones de salida)
+PC3 [PC] -> (sin conexiones de salida)
+PC4 [PC] -> (sin conexiones de salida)
+[OK]    BFS desde PC1 -> PC1, SW1, PC3, SRV1, PC2
+[OK]    DFS desde PC1 -> PC1, SW1, SRV1, PC2, PC3
+[OK]    No alcanzables desde PC1 -> PC4
+
+=== 6 y 7. Recomendaciones para Ana ===
+1. Diego (2 en comun: [Beto, Carla])
+2. Elena (1 en comun: [Carla])
+[OK]    Cantidad de recomendaciones -> 2
+[OK]    6. Primera recomendacion -> Diego
+[OK]    6. Diego tiene dos amigos en comun -> 2
+[OK]    7. Segunda recomendacion -> Elena
+[OK]    7. Elena tiene un amigo en comun -> 1
+[OK]    No se recomienda a Ana ni a sus amigos directos
+
+=== 8. Eliminar la arista SW1 -> SRV1 ===
+Antes:   Desde PC1 se alcanzan 5 equipos: PC1, SW1, PC3, SRV1, PC2 | No alcanzables (1): PC4
+Despues: Desde PC1 se alcanzan 3 equipos: PC1, SW1, PC3 | No alcanzables (3): SRV1, PC2, PC4
+[OK]    BFS desde PC1 despues -> PC1, SW1, PC3
+[OK]    No alcanzables despues -> SRV1, PC2, PC4
+[OK]    SRV1 sigue llegando a PC2 (solo se quito una arista)
+
+Resultado: 27 aprobadas, 0 fallidas, 27 en total

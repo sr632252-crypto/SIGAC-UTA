@@ -1,0 +1,278 @@
+SIGAC-UTA - Sistema Inteligente de Gestion Academica y Conectividad
+Se cargaron los datos del caso integrador (7 estudiantes, 6 equipos, 5 usuarios).
+
+========== MENU PRINCIPAL ==========
+1. Gestion de estudiantes (M1)
+2. Atencion e historial (M2)
+3. Organizacion academica (M3)
+4. Red de laboratorios (M4)
+5. Recomendaciones sociales (M5)
+6. Ejecutar caso integrador del examen
+7. Ejecutar pruebas (normales, extremas y erroneas)
+0. Salir
+Opcion: 
+--- M1. Gestion de estudiantes ---
+1. Registrar estudiante
+2. Buscar por matricula
+3. Actualizar estudiante
+4. Eliminar estudiante
+5. Listar (vector)
+6. Listar (lista enlazada)
+7. Comparar busqueda secuencial vs ABB
+0. Volver
+Opcion: [0] 50 - Carlos Mena (Software)
+[1] 30 - Lucia Paredes (Software)
+[2] 70 - Mateo Villacis (TI)
+[3] 20 - Sofia Lopez (Software)
+[4] 40 - Andres Chicaiza (Software)
+[5] 60 - Valeria Ortiz (TI)
+[6] 80 - Paul Sanchez (Telecomunicaciones)
+
+--- M1. Gestion de estudiantes ---
+1. Registrar estudiante
+2. Buscar por matricula
+3. Actualizar estudiante
+4. Eliminar estudiante
+5. Listar (vector)
+6. Listar (lista enlazada)
+7. Comparar busqueda secuencial vs ABB
+0. Volver
+Opcion: Matricula  Secuencial   ABB   
+50         1            1     
+30         2            2     
+70         3            2     
+20         4            3     
+40         5            3     
+60         6            3     
+80         7            3     
+Promedio   4.00         2.43  
+Altura del ABB: 3
+
+--- M1. Gestion de estudiantes ---
+1. Registrar estudiante
+2. Buscar por matricula
+3. Actualizar estudiante
+4. Eliminar estudiante
+5. Listar (vector)
+6. Listar (lista enlazada)
+7. Comparar busqueda secuencial vs ABB
+0. Volver
+Opcion: 
+========== MENU PRINCIPAL ==========
+1. Gestion de estudiantes (M1)
+2. Atencion e historial (M2)
+3. Organizacion academica (M3)
+4. Red de laboratorios (M4)
+5. Recomendaciones sociales (M5)
+6. Ejecutar caso integrador del examen
+7. Ejecutar pruebas (normales, extremas y erroneas)
+0. Salir
+Opcion: 
+--- M3. Organizacion academica ---
+1. Mostrar jerarquia (arbol general)
+2. Agregar facultad
+3. Agregar carrera
+4. Recorridos del ABB (preorden, inorden, posorden)
+5. Insertar estudiante en el ABB
+6. Buscar estudiante en el ABB
+7. Eliminar estudiante del ABB
+8. Datos del ABB (tamanio, altura, raiz)
+0. Volver
+Opcion: Universidad: UTA - Universidad Tecnica de Ambato
+    |-- Facultad: FISEI - Ingenieria en Sistemas, Electronica e Industrial
+        |-- Carrera: Software - Ingenieria en Software
+            |-- Estudiante: 50 - Carlos Mena
+            |-- Estudiante: 30 - Lucia Paredes
+            |-- Estudiante: 20 - Sofia Lopez
+            |-- Estudiante: 40 - Andres Chicaiza
+        |-- Carrera: TI - Tecnologias de la Informacion
+            |-- Estudiante: 70 - Mateo Villacis
+            |-- Estudiante: 60 - Valeria Ortiz
+        |-- Carrera: Telecomunicaciones - Telecomunicaciones
+            |-- Estudiante: 80 - Paul Sanchez
+
+--- M3. Organizacion academica ---
+1. Mostrar jerarquia (arbol general)
+2. Agregar facultad
+3. Agregar carrera
+4. Recorridos del ABB (preorden, inorden, posorden)
+5. Insertar estudiante en el ABB
+6. Buscar estudiante en el ABB
+7. Eliminar estudiante del ABB
+8. Datos del ABB (tamanio, altura, raiz)
+0. Volver
+Opcion: Preorden: 50, 30, 20, 40, 70, 60, 80
+Inorden:  20, 30, 40, 50, 60, 70, 80
+Posorden: 20, 40, 30, 60, 80, 70, 50
+
+--- M3. Organizacion academica ---
+1. Mostrar jerarquia (arbol general)
+2. Agregar facultad
+3. Agregar carrera
+4. Recorridos del ABB (preorden, inorden, posorden)
+5. Insertar estudiante en el ABB
+6. Buscar estudiante en el ABB
+7. Eliminar estudiante del ABB
+8. Datos del ABB (tamanio, altura, raiz)
+0. Volver
+Opcion: 
+========== MENU PRINCIPAL ==========
+1. Gestion de estudiantes (M1)
+2. Atencion e historial (M2)
+3. Organizacion academica (M3)
+4. Red de laboratorios (M4)
+5. Recomendaciones sociales (M5)
+6. Ejecutar caso integrador del examen
+7. Ejecutar pruebas (normales, extremas y erroneas)
+0. Salir
+Opcion: 
+--- M4. Red de laboratorios ---
+1. Mostrar red
+2. Agregar equipo
+3. Agregar conexion (arista dirigida con peso)
+4. Eliminar conexion
+5. Eliminar equipo
+6. Recorrido BFS
+7. Recorrido DFS
+8. Equipos no alcanzables
+0. Volver
+Opcion: PC1 [PC] -> [SW1(1), PC3(4)]
+SW1 [Switch] -> [SRV1(2)]
+SRV1 [Servidor] -> [PC2(3)]
+PC2 [PC] -> (sin conexiones de salida)
+PC3 [PC] -> (sin conexiones de salida)
+PC4 [PC] -> (sin conexiones de salida)
+
+--- M4. Red de laboratorios ---
+1. Mostrar red
+2. Agregar equipo
+3. Agregar conexion (arista dirigida con peso)
+4. Eliminar conexion
+5. Eliminar equipo
+6. Recorrido BFS
+7. Recorrido DFS
+8. Equipos no alcanzables
+0. Volver
+Opcion: Origen: BFS: PC1, SW1, PC3, SRV1, PC2
+
+--- M4. Red de laboratorios ---
+1. Mostrar red
+2. Agregar equipo
+3. Agregar conexion (arista dirigida con peso)
+4. Eliminar conexion
+5. Eliminar equipo
+6. Recorrido BFS
+7. Recorrido DFS
+8. Equipos no alcanzables
+0. Volver
+Opcion: Origen: Destino: Conexion eliminada.
+
+--- M4. Red de laboratorios ---
+1. Mostrar red
+2. Agregar equipo
+3. Agregar conexion (arista dirigida con peso)
+4. Eliminar conexion
+5. Eliminar equipo
+6. Recorrido BFS
+7. Recorrido DFS
+8. Equipos no alcanzables
+0. Volver
+Opcion: Origen: Desde PC1 se alcanzan 3 equipos: PC1, SW1, PC3
+No alcanzables (3): SRV1, PC2, PC4
+
+--- M4. Red de laboratorios ---
+1. Mostrar red
+2. Agregar equipo
+3. Agregar conexion (arista dirigida con peso)
+4. Eliminar conexion
+5. Eliminar equipo
+6. Recorrido BFS
+7. Recorrido DFS
+8. Equipos no alcanzables
+0. Volver
+Opcion: 
+========== MENU PRINCIPAL ==========
+1. Gestion de estudiantes (M1)
+2. Atencion e historial (M2)
+3. Organizacion academica (M3)
+4. Red de laboratorios (M4)
+5. Recomendaciones sociales (M5)
+6. Ejecutar caso integrador del examen
+7. Ejecutar pruebas (normales, extremas y erroneas)
+0. Salir
+Opcion: 
+--- M5. Recomendaciones sociales ---
+1. Mostrar red social
+2. Agregar usuario
+3. Registrar amistad
+4. Eliminar amistad
+5. Ver amigos de un usuario
+6. Recomendar contactos
+0. Volver
+Opcion: Usuario: 1. Diego (2 en comun: [Beto, Carla])
+2. Elena (1 en comun: [Carla])
+
+--- M5. Recomendaciones sociales ---
+1. Mostrar red social
+2. Agregar usuario
+3. Registrar amistad
+4. Eliminar amistad
+5. Ver amigos de un usuario
+6. Recomendar contactos
+0. Volver
+Opcion: 
+========== MENU PRINCIPAL ==========
+1. Gestion de estudiantes (M1)
+2. Atencion e historial (M2)
+3. Organizacion academica (M3)
+4. Red de laboratorios (M4)
+5. Recomendaciones sociales (M5)
+6. Ejecutar caso integrador del examen
+7. Ejecutar pruebas (normales, extremas y erroneas)
+0. Salir
+Opcion: 
+--- M2. Atencion e historial ---
+1. Nueva solicitud de laboratorio
+2. Ver solicitudes pendientes (FIFO)
+3. Procesar siguiente solicitud
+4. Ver ultimas operaciones (LIFO)
+5. Deshacer ultima operacion
+0. Volver
+Opcion: Matricula del estudiante: Equipo (ej. PC1): Motivo: Solicitud en cola: #1 | matricula 50 | equipo PC1 | Practica de Java
+
+--- M2. Atencion e historial ---
+1. Nueva solicitud de laboratorio
+2. Ver solicitudes pendientes (FIFO)
+3. Procesar siguiente solicitud
+4. Ver ultimas operaciones (LIFO)
+5. Deshacer ultima operacion
+0. Volver
+Opcion: Turno 1: #1 | matricula 50 | equipo PC1 | Practica de Java
+
+--- M2. Atencion e historial ---
+1. Nueva solicitud de laboratorio
+2. Ver solicitudes pendientes (FIFO)
+3. Procesar siguiente solicitud
+4. Ver ultimas operaciones (LIFO)
+5. Deshacer ultima operacion
+0. Volver
+Opcion: Atendida solicitud #1: Carlos Mena (50) usa PC1 - Practica de Java
+
+--- M2. Atencion e historial ---
+1. Nueva solicitud de laboratorio
+2. Ver solicitudes pendientes (FIFO)
+3. Procesar siguiente solicitud
+4. Ver ultimas operaciones (LIFO)
+5. Deshacer ultima operacion
+0. Volver
+Opcion: 
+========== MENU PRINCIPAL ==========
+1. Gestion de estudiantes (M1)
+2. Atencion e historial (M2)
+3. Organizacion academica (M3)
+4. Red de laboratorios (M4)
+5. Recomendaciones sociales (M5)
+6. Ejecutar caso integrador del examen
+7. Ejecutar pruebas (normales, extremas y erroneas)
+0. Salir
+Opcion: Hasta luego.

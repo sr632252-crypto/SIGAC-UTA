@@ -113,12 +113,27 @@ Resultado de la última ejecución: **CasoIntegrador 27/27** y **PruebasSIGAC 59
 | M5 > 6 con Zoe | Error "No existe el usuario: Zoe" |
 | Opción 9 en el menú principal | "Opcion no valida." |
 
-## 6. Evidencia de ejecución
+## 6. Capturas de ejecución
 
-En `docs/capturas/` están las salidas reales de la consola:
+Capturas tomadas en VS Code ejecutando el proyecto (Windows, JDK 25 del Extension Pack for Java).
 
-- `salida-caso-integrador.txt`: opción 6 del menú, 27 aprobadas.
-- `salida-pruebas.txt`: opción 7 del menú, 59 aprobadas.
-- `salida-menu.txt`: recorrido por los menús M1 a M5 (listar, comparar búsquedas, jerarquía, recorridos, BFS, eliminar arista, recomendaciones, solicitudes FIFO).
+**Caso integrador (27/27)**
 
-Las capturas de pantalla (`.png`) de la ejecución en la computadora de cada integrante se agregan en la misma carpeta.
+![Caso integrador parte 1](capturas/01-caso-integrador-parte1.png)
+![Caso integrador parte 2](capturas/02-caso-integrador-parte2.png)
+
+**Pruebas normales, extremas y erróneas (59/59)**
+
+![Pruebas normales](capturas/03-pruebas-normales.png)
+![Pruebas extremas](capturas/04-pruebas-extremas.png)
+![Pruebas erroneas](capturas/05-pruebas-erroneas.png)
+
+**Menú principal**
+
+![Menu principal](capturas/06-menu-principal.png)
+
+También están las salidas completas en texto:
+
+- `capturas/salida-caso-integrador.txt`
+- `capturas/salida-pruebas.txt`
+- `capturas/salida-menu.txt` (recorrido por los menús M1 a M5)
